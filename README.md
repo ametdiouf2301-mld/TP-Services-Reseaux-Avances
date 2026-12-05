@@ -24,7 +24,10 @@ Installation et configuration de SSH, authentification par clés et mise en plac
 
 ### TP 2 : RDP
 
-En cours de réalisation.
+Configuration du serveur RDP Windows, connexion depuis
+Windows et Linux et utilisation du service RDP sous VirtualBox.
+
+[Consulter le TP RDP](https://github.com/ametdiouf2301-mld/TP-RDP)
 
 ### TP 3 : VNC et noVNC
 
