@@ -18,7 +18,9 @@ Ce dépôt regroupe les travaux pratiques réalisés dans le cadre du cours de S
 
 ### TP 1 : SSH
 
-Lien à ajouter.
+Installation et configuration de SSH, authentification par clés et mise en place de tunnels SSH.
+
+[Consulter le TP SSH](https://github.com/ametdiouf2301-mld/TP-SSH)
 
 ### TP 2 : RDP
 
