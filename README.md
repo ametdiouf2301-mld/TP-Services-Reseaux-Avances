@@ -37,4 +37,6 @@ Installation, configuration et sécurisation des services VNC et noVNC.
 
 ### TP 4 : DHCP
 
-[TP DHCP - Déploiement d'un serveur Kea](TP-DHCP/README.md)
+Installation et configuration du serveur DHCP Kea, observation du cycle DORA, réservation MAC et gestion des baux avec MySQL et l'API REST.
+
+[Consulter le TP DHCP](TP-DHCP/README.md)
