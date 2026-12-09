@@ -34,3 +34,7 @@ Windows et Linux et utilisation du service RDP sous VirtualBox.
 Installation, configuration et sécurisation des services VNC et noVNC.
 
 [Consulter le TP VNC et noVNC](https://github.com/ametdiouf2301-mld/TP-VNC-noVNC)
+
+### TP 4 : DHCP
+
+[TP DHCP - Déploiement d'un serveur Kea](TP-DHCP/README.md)
